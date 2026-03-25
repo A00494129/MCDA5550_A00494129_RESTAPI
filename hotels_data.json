@@ -1,0 +1,30 @@
+[
+    {
+      "id": 1,
+      "name": "Marriott",
+      "location": "Halifax",
+      "description": "Luxury stay in the heart of Halifax.",
+      "price_per_night": "250.00"
+    },
+    {
+      "id": 2,
+      "name": "Hilton",
+      "location": "Toronto",
+      "description": "Comfortable rooms with amazing views.",
+      "price_per_night": "300.00"
+    },
+    {
+      "id": 3,
+      "name": "Sheraton",
+      "location": "Vancouver",
+      "description": "Elegant experience near the harbor.",
+      "price_per_night": "280.00"
+    },
+    {
+      "id": 4,
+      "name": "Westin",
+      "location": "Montreal",
+      "description": "Modern amenities and great service.",
+      "price_per_night": "220.00"
+    }
+]
